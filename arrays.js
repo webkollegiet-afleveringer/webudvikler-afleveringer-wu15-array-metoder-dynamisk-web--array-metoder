@@ -35,3 +35,12 @@ console.log("Opgave 3b", dogsArray.includes("Baxter"));
 
 
 // --- opgave 4 ---
+
+console.log("Opgave 4a", catsArray.find((cat) => cat === "Bagheera"));
+
+console.log("Opgave 4b", catsArray.find((cat) => cat === "Salem"));
+
+
+
+// --- opgave 5 ---
+
