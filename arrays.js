@@ -50,3 +50,6 @@ console.log("Opgave 5", numbersArrayTimes3);
 
 
 
+// --- opgave 6 ---
+
+console.log("Opgave 6", dogsArray.join(""));
