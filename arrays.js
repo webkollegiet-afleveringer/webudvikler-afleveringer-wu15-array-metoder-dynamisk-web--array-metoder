@@ -44,3 +44,9 @@ console.log("Opgave 4b", catsArray.find((cat) => cat === "Salem"));
 
 // --- opgave 5 ---
 
+let numbersArrayTimes3 = numbersArray.map((value) => value * 3);
+
+console.log("Opgave 5", numbersArrayTimes3);
+
+
+
