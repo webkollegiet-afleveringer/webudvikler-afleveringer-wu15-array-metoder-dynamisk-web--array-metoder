@@ -53,3 +53,11 @@ console.log("Opgave 5", numbersArrayTimes3);
 // --- opgave 6 ---
 
 console.log("Opgave 6", dogsArray.join(""));
+
+
+
+// --- opgave 7 ---
+
+console.log("Opgave 7a", fruitsArray.findIndex((fruit) => fruit === "Mango"));
+
+console.log("Opgave 7b", fruitsArray.findIndex((fruit) => fruit === "Blåbær"));
