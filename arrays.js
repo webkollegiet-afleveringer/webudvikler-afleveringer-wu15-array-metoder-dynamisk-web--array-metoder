@@ -6,3 +6,25 @@ let numbersArray = [12, 4, 45, 17, 2, 26, 7, 55, 48, 32, 21]
 // --- Løs opgaverne herunder --- 
 
 
+// --- opgave 1 ---
+
+function greaterThan20(value) {
+   return value >= 20;
+};
+
+let newNumbers = numbersArray.filter(greaterThan20);
+
+console.log("Opgave 1", newNumbers);
+
+
+
+// --- opgave 2 ---
+
+catsArray.push("Sniffles");
+
+console.log("Opgave 2", catsArray);
+
+
+
+// --- opgave 3 ---
+
