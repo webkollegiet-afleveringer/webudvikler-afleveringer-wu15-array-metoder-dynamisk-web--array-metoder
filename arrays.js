@@ -61,3 +61,11 @@ console.log("Opgave 6", dogsArray.join(""));
 console.log("Opgave 7a", fruitsArray.findIndex((fruit) => fruit === "Mango"));
 
 console.log("Opgave 7b", fruitsArray.findIndex((fruit) => fruit === "Blåbær"));
+
+
+
+// --- opgave 8 ---
+
+dogsArray.splice(dogsArray.findIndex((dog) => dog === "Polly"), 1);
+
+console.log("Opgave 8", dogsArray);
